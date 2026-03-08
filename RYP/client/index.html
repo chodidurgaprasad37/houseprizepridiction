@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>House Price Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Hyderabad House Price Prediction</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- BOX 1 : INPUTS -->
+        <div class="box1">
+
+            <h2>Enter House Details</h2>
+
+            <label>Area (Sqft)</label>
+            <input type="number" id="area">
+
+            <label>Rate per Sqft</label>
+            <input type="number" id="rate">
+
+            <label>BHK</label>
+            <select id="bhk">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+            </select>
+
+            <label>Building Status</label>
+            <select id="status">
+                <option value="ready_to_move">Ready To Move</option>
+                <option value="under_construction">Under Construction</option>
+            </select>
+
+            <label>Location</label>
+            <select id="location">
+                <option value="">Select Location</option>
+                <option value="kukatpally">Kukatpally</option>
+                <option value="miyapur">Miyapur</option>
+                <option value="gachibowli">Gachibowli</option>
+                <option value="hitech_city">Hitech City</option>
+                <option value="madhapur">Madhapur</option>
+                <option value="banjara_hills">Banjara Hills</option>
+                <option value="jubilee_hills">Jubilee Hills</option>
+                <option value="kondapur">Kondapur</option>
+                <option value="lb_nagar">LB Nagar</option>
+                <option value="uppal">Uppal</option>
+            </select>
+
+            <button onclick="predictPrice()">Predict Price</button>
+
+        </div>
+
+
+        <!-- BOX 2 : OUTPUT -->
+        <div class="box2">
+
+            <h2>Prediction Result</h2>
+
+            <div class="price-box">
+                <p id="result">₹ --</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
